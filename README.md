@@ -47,8 +47,8 @@ This repository includes:
 | Design 13 | Design 14 | Design 15 |
 | <img src="assets/13.png" width="250"/> | <img src="assets/14.png" width="250"/> |<img src="assets/15.1..png" width="250"/>|
 | Design 16 | Design 17 | Design 18 |
-| <img src="assets/17.png" width="250"/> | <img src="assets/18.0.png" width="250"/> |
+| <img src="assets/17.png" width="250"/> | <img src="assets/18.0.png" width="250"/> | <img src="assets/18.1.png" width="250"/> | 
 | Design 19 | Design 20 | Design 21 |
-| <img src="assets/19.png" width="250"/> | <img src="assets/20.png" width="250"/> | <img src="assets/21.png" width="250"/> |
-| Design 22 | Design 23 |  |
-| <img src="assets/22.0.png" width="250"/> | <img src="assets/23.png" width="250"/> |  |
+| <img src="assets/19.png" width="250"/> | <img src="assets/20.0.png" width="250"/> | <img src="assets/21.png" width="250"/> |
+| Design 22 | Design 23 | Design 24 |
+| <img src="assets/22.0.png" width="250"/> | <img src="assets/20.1.png" width="250"/> |<img src="assets/23.png" width="250"/> |  
