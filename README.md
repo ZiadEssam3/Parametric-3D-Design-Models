@@ -33,7 +33,6 @@ This repository includes:
 ---
 
 ## 🖼️ Project Gallery
-## 🖼️ Project Gallery
 
 | Design 1 | Design 2 | Design 3 |
 |-----------|-----------|-----------|
