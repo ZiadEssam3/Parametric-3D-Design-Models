@@ -12,7 +12,7 @@
 
 ---
 
-## 🧠 About This Repository
+## 🧠 About  
 
 This repository includes:
 - 🔹 Parametric 3D models designed in **Autodesk Fusion 360**
@@ -33,30 +33,22 @@ This repository includes:
 ---
 
 ## 🖼️ Project Gallery
+## 🖼️ Project Gallery
 
 | Design 1 | Design 2 | Design 3 |
 |-----------|-----------|-----------|
 | <img src="assets/1.png" width="250"/> | <img src="assets/2.png" width="250"/> | <img src="assets/3.png" width="250"/> |
-| [View Design](Designs/1.f3d) / [STL](Designs/1.stl) / [GCODE](Designs/1.gcode) | [View Design](Designs/2.f3d) / [STL](Designs/2.stl) / [GCODE](Designs/2.gcode) | [View Design](Designs/3.f3d) / [STL](Designs/3.stl) / [GCODE](Designs/3.gcode) |
-
----
-
 | Design 4 | Design 5 | Design 6 |
-|-----------|-----------|-----------|
 | <img src="assets/4.png" width="250"/> | <img src="assets/5.png" width="250"/> | <img src="assets/6.png" width="250"/> |
-| [View Design](Designs/4.f3d) / [STL](Designs/4.stl) / [GCODE](Designs/4.gcode) | [View Design](Designs/5.f3d) / [STL](Designs/5.stl) / [GCODE](Designs/5.gcode) | [View Design](Designs/6.f3d) / [STL](Designs/6.stl) / [GCODE](Designs/6.gcode) |
-
----
-
 | Design 7 | Design 8 | Design 9 |
-|-----------|-----------|-----------|
 | <img src="assets/7.png" width="250"/> | <img src="assets/8.png" width="250"/> | <img src="assets/9.png" width="250"/> |
-| [View Design](Designs/7.f3d) / [STL](Designs/7.stl) / [GCODE](Designs/7.gcode) | [View Design](Designs/8.f3d) / [STL](Designs/8.stl) / [GCODE](Designs/8.gcode) | [View Design](Designs/9.f3d) / [STL](Designs/9.stl) / [GCODE](Designs/9.gcode) |
-
----
-
-## 🚀 How to Use
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/<your-username>/<repo-name>.git
+| Design 10 | Design 11 | Design 12 |
+| <img src="assets/10.png" width="250"/> | <img src="assets/11.png" width="250"/> | <img src="assets/12.png" width="250"/> |
+| Design 13 | Design 14 | Design 15 |
+| <img src="assets/13.png" width="250"/> | <img src="assets/14.png" width="250"/> |<img src="assets/15.1..png" width="250"/>|
+| Design 16 | Design 17 | Design 18 |
+| <img src="assets/17.png" width="250"/> | <img src="assets/18.0.png" width="250"/> |
+| Design 19 | Design 20 | Design 21 |
+| <img src="assets/19.png" width="250"/> | <img src="assets/20.png" width="250"/> | <img src="assets/21.png" width="250"/> |
+| Design 22 | Design 23 |  |
+| <img src="assets/22.0.png" width="250"/> | <img src="assets/23.png" width="250"/> |  |
